@@ -1,0 +1,9 @@
+{
+  "name": "ModaBey AI Store",
+  "description": "Premium AI-powered men's fashion store featuring smart styling, custom design generation, and seamless shopping experience.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
